@@ -1,0 +1,31 @@
+Open Library Thermodynamics Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key openlibrary-subjects-thermodynamics)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-thermodynamics/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-thermodynamics/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-thermodynamics/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-thermodynamics/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL708894W La science et l'hypothèse
+- /works/OL2916926W Fundamentals of engineering thermodynamics
+- /works/OL197787W Thermodynamics of the steam-engine and other heat-engines
+- /works/OL20841637W Physical Chemistry
+- /works/OL1210529W Statistical thermodynamics
+- /works/OL11173848W NASA-UVa light aerospace alloy and structures technology program (LA²ST)
+- /works/OL3079599W Statisticheskai︠a︡ fizika
+- /works/OL606640W Theory of heat
+- /works/OL708884W Thermodynamik
+- /works/OL8204690W Fundamentals of thermodynamics
+- /works/OL2637241W Thermodynamics
+- /works/OL5260822W Réflexions sur la puissance motrice du feu
+- /works/OL10041997W Thermodynamik
+- /works/OL1363136W Thermodynamics
+- /works/OL3848730W Eurotech direct '91
+- /works/OL1523350W Heat considered as a mode of motion
+- /works/OL215969W The principles of thermodynamics
+- /works/OL16316477W Commonly asked questions in thermodynamics
+- /works/OL21247817W Chemical Reaction Engineering
+- /works/OL4969410W Thermal hydraulics
+- /works/OL178703W A text-book of physics
+- /works/OL3284630W Heat and thermodynamics
+- /works/OL2656787W A modern course in statistical physics
+- /works/OL16134514W Energy systems
+- /works/OL1111436W A system of physical chemistry

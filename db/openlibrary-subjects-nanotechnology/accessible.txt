@@ -1,0 +1,31 @@
+Open Library Nanotechnology Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-016.json (key openlibrary-subjects-nanotechnology)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-nanotechnology/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-nanotechnology/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-nanotechnology/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-nanotechnology/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL46883W Prey
+- /works/OL20743382W 21st Century Nanoscience - a Handbook
+- /works/OL38499W The Diamond Age
+- /works/OL29914687W Altered Carbon
+- /works/OL16421115W Micro
+- /works/OL2664792W Robert Ludlum's The Lazarus vendetta
+- /works/OL20736440W Nanoscience
+- /works/OL20752356W Handbook of Materials for Nanomedicine
+- /works/OL12101101W Nanotechnology
+- /works/OL16664181W Handbook of zinc oxide and related materials
+- /works/OL20726263W Regenerative Medicine - from Protocol to Patient
+- /works/OL20665969W Advanced Materials
+- /works/OL20742731W Road from Nanomedicine to Precision Medicine
+- /works/OL15533604W Digital microfluidic biochips
+- /works/OL16954236W Carbon nanotubes
+- /works/OL21108691W Pulp and Paper Industry
+- /works/OL18771121W Metals in medicine
+- /works/OL4115937W Nanotechnology
+- /works/OL7940975W Encyclopedia of Nanoscience and Nanotechnology
+- /works/OL19851983W Future trends in microelectronics
+- /works/OL20446100W Advances in Nanotechnology
+- /works/OL12145051W Introduction to spintronics
+- /works/OL19802179W Artificial muscles
+- /works/OL20137895W RNA Nanotechnology and Therapeutics
+- /works/OL9767231W Nanotechnology

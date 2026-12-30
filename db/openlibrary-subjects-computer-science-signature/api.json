@@ -1,0 +1,14 @@
+{
+ "slug": "openlibrary-subjects-computer-science-signature",
+ "name": "Open Library Computer Science Works Signature Database",
+ "package": "superset-harvest",
+ "edition": "Signature",
+ "record_count": 25,
+ "label": "stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only",
+ "data_shard": "data/shard-016.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-computer-science-signature/",
+ "v2_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-computer-science-signature/v2/",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-computer-science-signature/phone/",
+ "ai_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-computer-science-signature/ai/",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/openlibrary-subjects-computer-science/"
+}

@@ -1,0 +1,26 @@
+Wifi Queue TEQL Link Weight Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-005.json (key all-types-2612-wifi-queue-teql-link-weight-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2612-wifi-queue-teql-link-weight-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2612-wifi-queue-teql-link-weight-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2612-wifi-queue-teql-link-weight-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2612-wifi-queue-teql-link-weight-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2612-PUB-01 Wi Fi Queue TEQL Link Weight Simulator - definition and scope
+- JAH-ALLTYPES-2612-PUB-02 Wi Fi Queue TEQL Link Weight Simulator - inputs and outputs
+- JAH-ALLTYPES-2612-PUB-03 Wi Fi Queue TEQL Link Weight Simulator - core algorithm
+- JAH-ALLTYPES-2612-PUB-04 Wi Fi Queue TEQL Link Weight Simulator - data structures
+- JAH-ALLTYPES-2612-PUB-05 Wi Fi Queue TEQL Link Weight Simulator - interfaces and protocols
+- JAH-ALLTYPES-2612-PUB-06 Wi Fi Queue TEQL Link Weight Simulator - deterministic test
+- JAH-ALLTYPES-2612-PUB-07 Wi Fi Queue TEQL Link Weight Simulator - works-or-not criterion
+- JAH-ALLTYPES-2612-PUB-08 Wi Fi Queue TEQL Link Weight Simulator - substitute simulator
+- JAH-ALLTYPES-2612-PUB-09 Wi Fi Queue TEQL Link Weight Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2612-PUB-10 Wi Fi Queue TEQL Link Weight Simulator - failure modes
+- JAH-ALLTYPES-2612-PUB-11 Wi Fi Queue TEQL Link Weight Simulator - safety and boundaries
+- JAH-ALLTYPES-2612-PUB-12 Wi Fi Queue TEQL Link Weight Simulator - accessibility plain version
+- JAH-ALLTYPES-2612-PUB-13 Wi Fi Queue TEQL Link Weight Simulator - privacy design
+- JAH-ALLTYPES-2612-PUB-14 Wi Fi Queue TEQL Link Weight Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2612-PUB-15 Wi Fi Queue TEQL Link Weight Simulator - generator option space
+- JAH-ALLTYPES-2612-PUB-16 Wi Fi Queue TEQL Link Weight Simulator - website and AI behavior
+- JAH-ALLTYPES-2612-PUB-17 Wi Fi Queue TEQL Link Weight Simulator - calculator design
+- JAH-ALLTYPES-2612-PUB-18 Wi Fi Queue TEQL Link Weight Simulator - patent/spec draft points
+- JAH-ALLTYPES-2612-PUB-19 Wi Fi Queue TEQL Link Weight Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2612-PUB-20 Wi Fi Queue TEQL Link Weight Simulator - hourly expansion next step

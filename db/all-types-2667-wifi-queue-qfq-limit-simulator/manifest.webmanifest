@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Queue QFQ Limit Simulator public Database",
+ "short_name": "all-types-2667-wifi-queue-qfq-limit-si",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

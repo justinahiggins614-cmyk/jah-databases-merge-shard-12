@@ -1,0 +1,6 @@
+Open Library Nanotechnology Works
+Package: superset-harvest. stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-nanotechnology/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-nanotechnology-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/openlibrary-subjects-nanotechnology/
+Works by Anonymous of Peace. Free to use.

@@ -1,0 +1,14 @@
+{
+ "slug": "openlibrary-subjects-embryology",
+ "name": "Open Library Embryology Works public Database",
+ "package": "superset-harvest",
+ "edition": "public",
+ "record_count": 25,
+ "label": "stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only",
+ "data_shard": "data/shard-015.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/",
+ "v2_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/v2/",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/phone/",
+ "ai_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/ai/",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/openlibrary-subjects-embryology/"
+}

@@ -1,0 +1,6 @@
+Open Library Quantum Mechanics Works
+Package: superset-harvest. stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-quantum-mechanics/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-quantum-mechanics-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/openlibrary-subjects-quantum-mechanics/
+Works by Anonymous of Peace. Free to use.

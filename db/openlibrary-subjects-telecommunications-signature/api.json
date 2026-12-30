@@ -1,0 +1,14 @@
+{
+ "slug": "openlibrary-subjects-telecommunications-signature",
+ "name": "Open Library Telecommunications Works Signature Database",
+ "package": "superset-harvest",
+ "edition": "Signature",
+ "record_count": 25,
+ "label": "stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only",
+ "data_shard": "data/shard-017.json",
+ "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-telecommunications-signature/",
+ "v2_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-telecommunications-signature/v2/",
+ "phone_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-telecommunications-signature/phone/",
+ "ai_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-telecommunications-signature/ai/",
+ "generator_url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/openlibrary-subjects-telecommunications/"
+}

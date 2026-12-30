@@ -1,0 +1,31 @@
+Open Library Cytology Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key openlibrary-subjects-cytology-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-cytology-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-cytology-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-cytology-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-cytology-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL24446425W International review of cytology
+- /works/OL21015217W International Review of Cell and Molecular Biology
+- /works/OL25727858W International Review of Cytology
+- /works/OL7938488W Molecular Biology of the Cell
+- /works/OL18922574W International review of cytology
+- /works/OL20744117W Advances in Cancer Research
+- /works/OL7138841W International Review of Cytology
+- /works/OL20746193W Advances in Biomembranes and Lipid Self-Assembly
+- /works/OL7938487W Essential Cell Biology
+- /works/OL3269846W Cell and Molecular Biology
+- /works/OL222777W Molecular biology of the gene
+- /works/OL4981744W Methods in Cell Biology
+- /works/OL16465641W Molecular Cell Biology
+- /works/OL1875974W Life
+- /works/OL1982627W Animal cell technology
+- /works/OL25704837W International Review of Cell and Molecular Biology
+- /works/OL1322573W The cytology and life-history of bacteria
+- /works/OL5901167W A textbook of histology
+- /works/OL2039539W Biochemistry
+- /works/OL21090883W Autophagy : Cancer, Other Pathologies, Inflammation, Immunity, Infection, and Aging
+- /works/OL29085090W Cell and Molecular Biology
+- /works/OL25645646W Methods in Cell Biology
+- /works/OL26562503W Cell and Molecular Biology
+- /works/OL4095351W Sensory mechanisms of the spinal cord
+- /works/OL2939549W The world of the cell

@@ -1,0 +1,18 @@
+Signature Respiratory Protection Fit Test Gate — public database
+best-AI safety/capability gate design study, labeled generated; educational only, not medical/legal advice; simulator, no parity claim.
+12 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key signature-respiratory-protection-fit-test-gate)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate/ai/
+Works by Anonymous of Peace. Free to use.
+- PUB-01 Respiratory protection is a top-cited OSHA standard
+- PUB-02 Medical evaluation comes before fit testing
+- PUB-03 Written program, worksite-specific
+- PUB-04 Fit testing: initial, change, at least annual
+- PUB-05 Assigned protection factors are class credit, not a measurement
+- PUB-06 Maximum use concentration capped by IDLH; APRs need oxygen
+- PUB-07 Cartridges: change schedule or ESLI, never smell
+- PUB-08 Facial hair in the seal collapses fit factor
+- PUB-09 Stubble nuance does not repeal the seal rule
+- PUB-10 User seal check is not a fit test
+- PUB-11 Phone/AI fit recommendation is a precursor, not a fit test
+- PUB-12 Continuous fit sensing is promising and small-n

@@ -1,0 +1,31 @@
+Open Library Calculus Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-017.json (key openlibrary-subjects-calculus)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-calculus/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-calculus/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-calculus/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-calculus/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL29064405W Calculus
+- /works/OL104736W Philosophiae naturalis principia mathematica
+- /works/OL9331625W A Course of Pure Mathematics
+- /works/OL7943061W Precalculus
+- /works/OL485863W Calculus
+- /works/OL510881W A Mind to Murder
+- /works/OL15859946W Calculus
+- /works/OL19560327W Introduction to Infinitesimal Analysis: Functions of One Real Variable
+- /works/OL7950355W Calculus, Early Transcendentals
+- /works/OL1213676W Problems and theorems in analysis
+- /works/OL29784W Physics
+- /works/OL1084219W Calculus Made Easy
+- /works/OL7943063W Calculus
+- /works/OL100903W Calculus
+- /works/OL7950296W Calculus, Concepts and Context
+- /works/OL485861W Calculus with analytic geometry
+- /works/OL16811476W Precalculus
+- /works/OL7950329W Single Variable Calculus, Early Transcendentals
+- /works/OL6571110W Calculus
+- /works/OL4449539W Calculus
+- /works/OL7943058W Precalculus With Limits
+- /works/OL19159706W Functions modeling change
+- /works/OL67103W Precalculus
+- /works/OL11854W Calculus with analytic geometry
+- /works/OL1794105W Theorie des fonctions analytiques

@@ -1,0 +1,8 @@
+JAH Databases Merge Shard 12
+Works by Anonymous of Peace. Free to use, no payment needed.
+178 sets, 356 databases, 7248 stored records. By package: {'all-types': 140, 'mind-blowing': 7, 'best-ai-max-out': 7, 'superset-harvest': 24}
+Hub: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/
+Registry: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/registry.json
+Master Singularity AI: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+DB AI is on-device local retrieval over stored records; cloud not connected on static pages.
+Exclusions: held #1077 (not in delta range, excluded); openlibrary-subjects-toxicology (held toxicology, not in delta, excluded); 17 of 23 best-AI 2026-12-29 gate dirs already live in merge shards 01-11 (dedupe exclusion); only unpublished gaps 135-141 published; superset runs through 2026-12-29-run8 already live in shard-11 and earlier (dedupe exclusion)

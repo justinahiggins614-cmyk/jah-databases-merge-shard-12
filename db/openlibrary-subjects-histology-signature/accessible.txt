@@ -1,0 +1,31 @@
+Open Library Histology Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key openlibrary-subjects-histology-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-histology-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-histology-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-histology-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-histology-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL3270243W A textbook of histology
+- /works/OL5602315W Bailey textbook of histology
+- /works/OL10714902W Handbuch der Gewebelehre des Menschen
+- /works/OL1471084W The microtomist's vade-mecum
+- /works/OL6562913W Radiation histopathology
+- /works/OL1910595W Recuerdos de mi vida
+- /works/OL2339166W The microscope
+- /works/OL1591643W A text-book of histology
+- /works/OL5901167W A textbook of histology
+- /works/OL6843106W Hewer's textbook of histology for medical students
+- /works/OL235789W Elements of histology
+- /works/OL1910552W Histología del sistema nervioso del hombre y de los vertebrados.
+- /works/OL2344626W Text-book of normal histology
+- /works/OL10723429W Taschenbuch der mikroskopischen Technik
+- /works/OL25250463W Fish Histology
+- /works/OL5276808W Histology
+- /works/OL8133176W Neuropeptides in the Cns (Part 1, Handbook of Chemical Neuroanatomy 3)
+- /works/OL17790878W Die pathologisch-histologischen Untersuchungsmethoden
+- /works/OL17086708W Lehrbuch der Histologie und der mikroskopischen Anatomie des Menschen
+- /works/OL12317276W Histologia básica
+- /works/OL3467359W Histology
+- /works/OL5901158W Special cytology, the form and functions of the cell in health and diseases
+- /works/OL7589523W A handbook of pathological anatomy and histology
+- /works/OL3760658W Lehrbuch der vergleichenden mikroskopischen Anatomie der Wirbeltiere
+- /works/OL2920880W Di Fiore's atlas of histology with functional correlations

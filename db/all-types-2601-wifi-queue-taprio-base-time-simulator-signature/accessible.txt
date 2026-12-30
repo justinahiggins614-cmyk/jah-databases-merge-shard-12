@@ -1,0 +1,26 @@
+Wifi Queue TAPRIO Base Time Simulator — Signature database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-004.json (key all-types-2601-wifi-queue-taprio-base-time-simulator-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2601-wifi-queue-taprio-base-time-simulator-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2601-wifi-queue-taprio-base-time-simulator-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2601-wifi-queue-taprio-base-time-simulator-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2601-wifi-queue-taprio-base-time-simulator-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2601-SIG-01 Wi Fi Queue TAPRIO Base Time Simulator - definition and scope
+- JAH-ALLTYPES-2601-SIG-02 Wi Fi Queue TAPRIO Base Time Simulator - inputs and outputs
+- JAH-ALLTYPES-2601-SIG-03 Wi Fi Queue TAPRIO Base Time Simulator - core algorithm
+- JAH-ALLTYPES-2601-SIG-04 Wi Fi Queue TAPRIO Base Time Simulator - data structures
+- JAH-ALLTYPES-2601-SIG-05 Wi Fi Queue TAPRIO Base Time Simulator - interfaces and protocols
+- JAH-ALLTYPES-2601-SIG-06 Wi Fi Queue TAPRIO Base Time Simulator - deterministic test
+- JAH-ALLTYPES-2601-SIG-07 Wi Fi Queue TAPRIO Base Time Simulator - works-or-not criterion
+- JAH-ALLTYPES-2601-SIG-08 Wi Fi Queue TAPRIO Base Time Simulator - substitute simulator
+- JAH-ALLTYPES-2601-SIG-09 Wi Fi Queue TAPRIO Base Time Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2601-SIG-10 Wi Fi Queue TAPRIO Base Time Simulator - failure modes
+- JAH-ALLTYPES-2601-SIG-11 Wi Fi Queue TAPRIO Base Time Simulator - safety and boundaries
+- JAH-ALLTYPES-2601-SIG-12 Wi Fi Queue TAPRIO Base Time Simulator - accessibility plain version
+- JAH-ALLTYPES-2601-SIG-13 Wi Fi Queue TAPRIO Base Time Simulator - privacy design
+- JAH-ALLTYPES-2601-SIG-14 Wi Fi Queue TAPRIO Base Time Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2601-SIG-15 Wi Fi Queue TAPRIO Base Time Simulator - generator option space
+- JAH-ALLTYPES-2601-SIG-16 Wi Fi Queue TAPRIO Base Time Simulator - website and AI behavior
+- JAH-ALLTYPES-2601-SIG-17 Wi Fi Queue TAPRIO Base Time Simulator - calculator design
+- JAH-ALLTYPES-2601-SIG-18 Wi Fi Queue TAPRIO Base Time Simulator - patent/spec draft points
+- JAH-ALLTYPES-2601-SIG-19 Wi Fi Queue TAPRIO Base Time Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2601-SIG-20 Wi Fi Queue TAPRIO Base Time Simulator - hourly expansion next step

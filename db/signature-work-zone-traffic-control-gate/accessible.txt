@@ -1,0 +1,18 @@
+Signature Work Zone Traffic Control Gate — public database
+best-AI safety/capability gate design study, labeled generated; educational only, not medical/legal advice; simulator, no parity claim.
+12 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key signature-work-zone-traffic-control-gate)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-work-zone-traffic-control-gate/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-work-zone-traffic-control-gate/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-work-zone-traffic-control-gate/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-work-zone-traffic-control-gate/ai/
+Works by Anonymous of Peace. Free to use.
+- PUB-01 850 killed in work-zone crashes in 2024
+- PUB-02 Most of the dead are road users, not workers
+- PUB-03 Speed, rear-end and trucks dominate fatal crashes
+- PUB-04 No exposure denominator exists
+- PUB-05 Taper length is a formula, not a guess
+- PUB-06 Buffer space stays empty
+- PUB-07 Intrusion alerts miss most at night in rain
+- PUB-08 AI MUTCD inspection is a preprint, not an inspector
+- PUB-09 Seconds of warning is distance
+- PUB-10 Flaggers and devices are a system
+- PUB-11 Positive protection beats warnings where feasible
+- PUB-12 Intrusions and near misses are data

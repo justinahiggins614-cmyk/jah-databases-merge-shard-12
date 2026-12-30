@@ -1,0 +1,6 @@
+Open Library Algebra Works
+Package: superset-harvest. stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-algebra/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-algebra-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/openlibrary-subjects-algebra/
+Works by Anonymous of Peace. Free to use.

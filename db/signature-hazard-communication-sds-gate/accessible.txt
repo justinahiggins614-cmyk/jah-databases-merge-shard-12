@@ -1,0 +1,18 @@
+Signature Hazard Communication SDS Gate — public database
+best-AI safety/capability gate design study, labeled generated; educational only, not medical/legal advice; simulator, no parity claim.
+12 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key signature-hazard-communication-sds-gate)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-hazard-communication-sds-gate/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-hazard-communication-sds-gate/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-hazard-communication-sds-gate/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-hazard-communication-sds-gate/ai/
+Works by Anonymous of Peace. Free to use.
+- PUB-01 HazCom is OSHA's No. 2 cited standard
+- PUB-02 Written program and training lead citations
+- PUB-03 What the standard requires
+- PUB-04 SDS: 16 sections, readily accessible every shift
+- PUB-05 SDS errors are common in studied sets
+- PUB-06 Same substance, inconsistent SDSs
+- PUB-07 LLM SDS extraction below unsupervised threshold
+- PUB-08 Secondary containers: label it or immediate use only
+- PUB-09 HazCom 2024: GHS Rev. 7, tiered dates
+- PUB-10 Updates have clocks
+- PUB-11 Trade secret has a medical-emergency limit
+- PUB-12 Multi-employer and non-routine work

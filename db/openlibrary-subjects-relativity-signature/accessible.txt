@@ -1,0 +1,31 @@
+Open Library Relativity Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-016.json (key openlibrary-subjects-relativity-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-relativity-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-relativity-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-relativity-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-relativity-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL1088556W The ABC of atoms
+- /works/OL1214190W Über die spezielle und die allgemeine Relativitätstheorie
+- /works/OL4288870W Einstein
+- /works/OL1317804W A history of the theories of aether and electricity
+- /works/OL3242211W The man of reason
+- /works/OL1136794W Raum, Zeit, Materie
+- /works/OL212732W Kings dethroned
+- /works/OL5701762W Relativism
+- /works/OL5093676W The structure of the universe
+- /works/OL1214238W The principle of relativity
+- /works/OL2910251W Ontological relativity
+- /works/OL7478705W Modern electrical theory
+- /works/OL7594028W The absolute relations of time and space
+- /works/OL1311547W Raum und Zeit in der gegenwärtigen Physik
+- /works/OL1214152W Relativity
+- /works/OL18229540W Principles and political order
+- /works/OL18516763W The sociology of belief
+- /works/OL16572362W The geometry of special relativity
+- /works/OL2767616W Rationality, relativism, and incommensurability
+- /works/OL5110004W Objectivity, empiricism, and truth
+- /works/OL25198208W Relativism and Reality
+- /works/OL4090949W Empiricism, explanation, and rationality
+- /works/OL9491543W Knowledge as Social Order
+- /works/OL9491730W Protagoras and the Challenge of Relativism
+- /works/OL2774888W The possibility of relative truth

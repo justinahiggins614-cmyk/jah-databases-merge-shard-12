@@ -1,0 +1,26 @@
+Wifi Queue Earliest Deadline Tiebreak Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-001.json (key all-types-2577-wifi-queue-earliest-deadline-tiebreak-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2577-wifi-queue-earliest-deadline-tiebreak-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2577-wifi-queue-earliest-deadline-tiebreak-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2577-wifi-queue-earliest-deadline-tiebreak-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2577-wifi-queue-earliest-deadline-tiebreak-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2577-PUB-01 Wi Fi Queue Earliest Deadline Tiebreak Simulator - definition and scope
+- JAH-ALLTYPES-2577-PUB-02 Wi Fi Queue Earliest Deadline Tiebreak Simulator - inputs and outputs
+- JAH-ALLTYPES-2577-PUB-03 Wi Fi Queue Earliest Deadline Tiebreak Simulator - core algorithm
+- JAH-ALLTYPES-2577-PUB-04 Wi Fi Queue Earliest Deadline Tiebreak Simulator - data structures
+- JAH-ALLTYPES-2577-PUB-05 Wi Fi Queue Earliest Deadline Tiebreak Simulator - interfaces and protocols
+- JAH-ALLTYPES-2577-PUB-06 Wi Fi Queue Earliest Deadline Tiebreak Simulator - deterministic test
+- JAH-ALLTYPES-2577-PUB-07 Wi Fi Queue Earliest Deadline Tiebreak Simulator - works-or-not criterion
+- JAH-ALLTYPES-2577-PUB-08 Wi Fi Queue Earliest Deadline Tiebreak Simulator - substitute simulator
+- JAH-ALLTYPES-2577-PUB-09 Wi Fi Queue Earliest Deadline Tiebreak Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2577-PUB-10 Wi Fi Queue Earliest Deadline Tiebreak Simulator - failure modes
+- JAH-ALLTYPES-2577-PUB-11 Wi Fi Queue Earliest Deadline Tiebreak Simulator - safety and boundaries
+- JAH-ALLTYPES-2577-PUB-12 Wi Fi Queue Earliest Deadline Tiebreak Simulator - accessibility plain version
+- JAH-ALLTYPES-2577-PUB-13 Wi Fi Queue Earliest Deadline Tiebreak Simulator - privacy design
+- JAH-ALLTYPES-2577-PUB-14 Wi Fi Queue Earliest Deadline Tiebreak Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2577-PUB-15 Wi Fi Queue Earliest Deadline Tiebreak Simulator - generator option space
+- JAH-ALLTYPES-2577-PUB-16 Wi Fi Queue Earliest Deadline Tiebreak Simulator - website and AI behavior
+- JAH-ALLTYPES-2577-PUB-17 Wi Fi Queue Earliest Deadline Tiebreak Simulator - calculator design
+- JAH-ALLTYPES-2577-PUB-18 Wi Fi Queue Earliest Deadline Tiebreak Simulator - patent/spec draft points
+- JAH-ALLTYPES-2577-PUB-19 Wi Fi Queue Earliest Deadline Tiebreak Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2577-PUB-20 Wi Fi Queue Earliest Deadline Tiebreak Simulator - hourly expansion next step

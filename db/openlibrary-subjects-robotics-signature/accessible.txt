@@ -1,0 +1,31 @@
+Open Library Robotics Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-016.json (key openlibrary-subjects-robotics-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-robotics-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-robotics-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-robotics-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-robotics-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL46241W I, Robot
+- /works/OL16925984W Intelligent Robotics and Applications
+- /works/OL20665190W Transactions on Intelligent Welding Manufacturing
+- /works/OL6542637W Control and Dynamic Systems
+- /works/OL20689995W Informatics in Control Automation and Robotics
+- /works/OL16591798W Ungifted
+- /works/OL16596918W Computational biomechanics for medicine
+- /works/OL16957660W Experimental robotics
+- /works/OL20031059W Mindstorms
+- /works/OL20088449W The Perfect Wife
+- /works/OL3848730W Eurotech direct '91
+- /works/OL4091721W Automatic control
+- /works/OL17471332W Informatics In Control Automation And Robotics
+- /works/OL20674507W New Trends in Medical and Service Robots
+- /works/OL20779982W Social Robotics
+- /works/OL4097272W Quantitative feedback theory
+- /works/OL20728773W Service Orientation in Holonic and Multi-Agent Manufacturing
+- /works/OL20726242W Robotics in Education
+- /works/OL61986W Robots
+- /works/OL5353334W Robot
+- /works/OL20674712W Robot Operating System
+- /works/OL3465300W Karel the Robot
+- /works/OL664496W The robot builder's bonanza
+- /works/OL19668878W Rise of the Robots
+- /works/OL20816391W Interactive Collaborative Robotics

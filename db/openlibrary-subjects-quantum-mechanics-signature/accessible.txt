@@ -1,0 +1,31 @@
+Open Library Quantum Mechanics Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-016.json (key openlibrary-subjects-quantum-mechanics-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-quantum-mechanics-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-quantum-mechanics-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-quantum-mechanics-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-quantum-mechanics-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL4288870W Einstein
+- /works/OL16142215W A Universe from Nothing
+- /works/OL11168049W Computed potential energy surfaces for chemical reactions
+- /works/OL17488832W Farewell To Reality
+- /works/OL24513723W Helgoland
+- /works/OL4455199W Microcomputer quantum mechanics
+- /works/OL25747284W Quantum Mechanics
+- /works/OL2224821W Operational quantum physics
+- /works/OL5084299W Extraction of in-medium nucleon-nucleon amplitude from experiment
+- /works/OL3923156W Modern quantum mechanics
+- /works/OL15181874W Dark Matter
+- /works/OL2746336W Path integrals in physics
+- /works/OL8639094W Quantum#
+- /works/OL46143417W Simulated Reality
+- /works/OL13554913W Quantum coherence and decoherence
+- /works/OL3380918W Nonlinear, deformed, and irreversible quantum systems
+- /works/OL2037127W Quantum transport theory
+- /works/OL13422409W Als ich schlief
+- /works/OL17367602W Science and Reality
+- /works/OL12332236W Asymptotic methods in quantum mechanics
+- /works/OL3109405W Proceedings of the International Conference on Path Integrals in Physics
+- /works/OL16102098W Il segreto dell'universo
+- /works/OL12846925M Gauge Theories, Applied Supersymmetry, Quantum Gravity
+- /works/OL13330172M Fundamentos de fisica cuantica/ Fundamentals of Quantum Physics
+- /works/OL12827219W Die statistische Theorie des Atoms und ihre Anwendungen

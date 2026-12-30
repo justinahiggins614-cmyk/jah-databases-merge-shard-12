@@ -1,0 +1,31 @@
+Open Library Aerodynamics Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-016.json (key openlibrary-subjects-aerodynamics-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-aerodynamics-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-aerodynamics-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-aerodynamics-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-aerodynamics-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL134267W My Early Life
+- /works/OL3904476W Aerodynamics for engineering students
+- /works/OL20227041W Wind Loading of Structures
+- /works/OL5555095W English-Greek dictionary
+- /works/OL482726W Flight
+- /works/OL20711455W Fluid-Structure-Sound Interactions and Control
+- /works/OL1621586W Experiments in aerodynamics
+- /works/OL21035200W Elementary Flight Dynamics with an Introduction to Bifurcation and Continuation Methods
+- /works/OL1594114W Yacht racing
+- /works/OL4281522W The Miracle of Flight
+- /works/OL8696100W Recommended Practice
+- /works/OL5262785W Aero-hydrodynamics of sailing
+- /works/OL11594733W A near-wall Reynolds-stress closure without wall normals
+- /works/OL3287055W Aerodynamics for engineers
+- /works/OL11165282W Wind and seismic effects
+- /works/OL2965223W Theoretical aerodynamics
+- /works/OL8254326W Aerodynamics of low reynolds number flyers
+- /works/OL5796710W Flight mechanics modeling and analysis
+- /works/OL2348119W Wind effects on structures
+- /works/OL11165680W Cold-air performance of compressor-drive turbine of Department of Energy upgraded automobile gas turbine engine
+- /works/OL11174164W An initial investigation into methods of computing transonic aerodynamic sensitivity coefficients
+- /works/OL11174165W Development of direct-inverse 3-D methods for applied transonic aerodynamic wing design and analysis
+- /works/OL1194292W The elements of aerofoil and airscrew theory
+- /works/OL21120389W Flight Theory and Aerodynamics
+- /works/OL8401939W Mechanics of flight

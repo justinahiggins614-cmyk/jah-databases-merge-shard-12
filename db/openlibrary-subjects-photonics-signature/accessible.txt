@@ -1,0 +1,31 @@
+Open Library Photonics Works — Signature database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-017.json (key openlibrary-subjects-photonics-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-photonics-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-photonics-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-photonics-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-photonics-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL19809222W Handbook of nanophysics
+- /works/OL25123796W Biomedical Photonics Handbook
+- /works/OL21404599W Principles of Nano-Optics
+- /works/OL8638004W Fiber optics
+- /works/OL8637403W Microwave Photonics
+- /works/OL16167415W Guided wave photonics
+- /works/OL21162350W Fundamentals of Photonics
+- /works/OL15183523W Conjugated Polymer and Molecular Interfaces
+- /works/OL19432437W Biophotonics
+- /works/OL9767165W Photonic MEMS devices
+- /works/OL16361255W Fourier modal method and its applications in computational nanophotonics
+- /works/OL18916151W Photons plus ultrasound
+- /works/OL18579312W Silicon nanophotonics
+- /works/OL18507443W Silicon photonics
+- /works/OL4974704W Optics and photonics
+- /works/OL23184799W Numerical methods in photonics
+- /works/OL21255453W High-Speed Photonics Interconnects
+- /works/OL16342624W Nonlinear optical systems
+- /works/OL8362698W Conducting polymers, fundamentals and applications
+- /works/OL25223767W Advances in Optoelectronic Technology and Industry Development
+- /works/OL25124703W Practical Applications of Microresonators in Optics and Photonics
+- /works/OL13745674W Photonic waveguides
+- /works/OL15602104W Computational photonics
+- /works/OL16202269W Laser diodes and their applications to communications and information processing
+- /works/OL16471279W Silicon photonics

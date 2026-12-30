@@ -1,0 +1,31 @@
+Open Library Biotechnology Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-016.json (key openlibrary-subjects-biotechnology)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-biotechnology/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-biotechnology/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-biotechnology/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-biotechnology/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL8894965W NASA/DoD aerospace knowledge diffusion research project
+- /works/OL19824143W Advances in applied microbiology
+- /works/OL46904W Next
+- /works/OL4459896W Sensory evaluation techniques
+- /works/OL854917W Codex alimentarius
+- /works/OL20736324W Current Developments in Biotechnology and Bioengineering
+- /works/OL24217656W The Code Breaker
+- /works/OL22136639W Spherical Nucleic Acids
+- /works/OL12336047W Reproductive biology and early life history of fishes in the Ohio River drainage
+- /works/OL20598139W Current Developments in Biotechnology and Bioengineering
+- /works/OL18002251W Progress in industrial microbiology
+- /works/OL9311394W Proceedings of the 13th World Congress, International Federation of Automatic Control
+- /works/OL11336578W The international biotechnology directory 1990
+- /works/OL8135503W Mount Dragon
+- /works/OL3000690W Extraordinary groups
+- /works/OL1982627W Animal cell technology
+- /works/OL3471909W Practical Handbook of Biochemistry and Molecular Biology
+- /works/OL17762236W Borne
+- /works/OL20672716W Proceedings of the 2nd International Conference on Green Communications and Networks 2012
+- /works/OL20775513W Handbook of nonmedical applications of liposomes
+- /works/OL15936185W Biotechnology fundamentals
+- /works/OL15533604W Digital microfluidic biochips
+- /works/OL8647200W Biotechnology & Genetic Engineering Reviews
+- /works/OL22055475W Pharmaceutical Biotechnology
+- /works/OL2744505W Molecular biotechnology

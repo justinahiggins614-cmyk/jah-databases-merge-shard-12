@@ -1,0 +1,31 @@
+Open Library Geometry Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-017.json (key openlibrary-subjects-geometry)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-geometry/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-geometry/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-geometry/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-geometry/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL118388W Flatland
+- /works/OL912133W Elements
+- /works/OL1151518W Discours de la méthode
+- /works/OL33207850W Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei
+- /works/OL1536698W Mathematical recreations and problems of past and present times
+- /works/OL9294003W Mathematics Plus (Maths Plus)
+- /works/OL14996323W MathScape
+- /works/OL3783651W Elementarmathematik vom höheren Standpunkte aus
+- /works/OL1213676W Problems and theorems in analysis
+- /works/OL485862W Elementary linear algebra
+- /works/OL9897484W Begin Smart
+- /works/OL5844200W Elementi di geometria proiettiva
+- /works/OL253553W The complete measurer
+- /works/OL10454086W Elementa
+- /works/OL8582057W Test Time! Practice Books That Meet The Standards
+- /works/OL243759W T. Sundara Row's geometric exercises in paper folding
+- /works/OL219868W Elements of geometry
+- /works/OL10454085W Elements
+- /works/OL2393821W Allgemeine Flächentheorie
+- /works/OL2495347W Mathematics of the 19th Century
+- /works/OL16746826W Elements of geometry
+- /works/OL151416W Euclid and his modern rivals
+- /works/OL5681640W The works of Archimedes
+- /works/OL14996308W Geometry
+- /works/OL3783596W Famous Problems of Elementary Geometry

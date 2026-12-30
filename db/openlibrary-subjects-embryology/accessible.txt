@@ -1,0 +1,31 @@
+Open Library Embryology Works — public database
+stored harvested metadata records; dataset files referenced at source, not copied or held; bibliographic metadata only.
+25 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key openlibrary-subjects-embryology)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/openlibrary-subjects-embryology/ai/
+Works by Anonymous of Peace. Free to use.
+- /works/OL107195W The Pilgrim's Progress
+- /works/OL11672W The Evolution of Man
+- /works/OL3501315W Langman's medical embryology
+- /works/OL3535885W Botany
+- /works/OL16952608W Current topics in developmental biology
+- /works/OL28594694W Annual report
+- /works/OL1994101W The developing human
+- /works/OL7869827W Text-book of the embryology of man and mammals
+- /works/OL3943457W Living embryos
+- /works/OL20829295W American Stories
+- /works/OL6602871W Developmental anatomy
+- /works/OL1500197W Methods of study in natural history
+- /works/OL18476415W Fetal and neonatal brain injury
+- /works/OL5602317W Text-book of embryology
+- /works/OL5729052W An egg is quiet
+- /works/OL197126W The development of the human body
+- /works/OL2563211W A married man
+- /works/OL7467521W The anatomy of the nervous system
+- /works/OL3368017W Early embryology of the chick
+- /works/OL4445225W A laboratory manual of vertebrate embryology
+- /works/OL1395001W Vertebrate zoology
+- /works/OL16968097W Current topics in developmental biology
+- /works/OL279317W Egg to Chick
+- /works/OL1994100W Before we are born
+- /works/OL20577720W It Transforms!

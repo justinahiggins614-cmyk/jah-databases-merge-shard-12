@@ -1,0 +1,3 @@
+Signature Work Zone Traffic Control Gate generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/signature-work-zone-traffic-control-gate/
+Generated output labeled generated, not stored.

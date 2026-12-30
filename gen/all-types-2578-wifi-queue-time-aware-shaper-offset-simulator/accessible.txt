@@ -1,0 +1,3 @@
+Wifi Queue Time Aware Shaper Offset Simulator generator
+https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/gen/all-types-2578-wifi-queue-time-aware-shaper-offset-simulator/
+Generated output labeled generated, not stored.

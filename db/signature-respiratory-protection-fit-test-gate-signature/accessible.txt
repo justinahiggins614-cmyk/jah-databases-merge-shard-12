@@ -1,0 +1,18 @@
+Signature Respiratory Protection Fit Test Gate — Signature database
+best-AI safety/capability gate design study, labeled generated; educational only, not medical/legal advice; simulator, no parity claim.
+12 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-015.json (key signature-respiratory-protection-fit-test-gate-signature)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate-signature/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate-signature/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate-signature/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/signature-respiratory-protection-fit-test-gate-signature/ai/
+Works by Anonymous of Peace. Free to use.
+- SIG-01 Gate outside the model
+- SIG-02 AI never replaces the program
+- SIG-03 Selection arithmetic shown, caps enforced
+- SIG-04 Medical before fit, sequence in code
+- SIG-05 Fit test bound to the exact facepiece
+- SIG-06 Seal-zone hair and alternatives
+- SIG-07 Seal check labelled honestly
+- SIG-08 Cartridge life by schedule, not smell
+- SIG-09 App/sensor claims bounded
+- SIG-10 Training, cleaning, storage, evaluation
+- SIG-11 Fresh own-site audit
+- SIG-12 Pressure invariance + namespace

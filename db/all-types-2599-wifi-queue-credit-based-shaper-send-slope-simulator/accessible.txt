@@ -1,0 +1,26 @@
+Wifi Queue Credit Based Shaper Send Slope Simulator — public database
+generated design study, labeled generated; synthetic records only.
+20 stored records in https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/data/shard-003.json (key all-types-2599-wifi-queue-credit-based-shaper-send-slope-simulator)
+URL: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2599-wifi-queue-credit-based-shaper-send-slope-simulator/
+2.0: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2599-wifi-queue-credit-based-shaper-send-slope-simulator/v2/ Phone: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2599-wifi-queue-credit-based-shaper-send-slope-simulator/phone/ DB AI: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-12/db/all-types-2599-wifi-queue-credit-based-shaper-send-slope-simulator/ai/
+Works by Anonymous of Peace. Free to use.
+- JAH-ALLTYPES-2599-PUB-01 Wi Fi Queue Credit Based Shaper Send Slope Simulator - definition and scope
+- JAH-ALLTYPES-2599-PUB-02 Wi Fi Queue Credit Based Shaper Send Slope Simulator - inputs and outputs
+- JAH-ALLTYPES-2599-PUB-03 Wi Fi Queue Credit Based Shaper Send Slope Simulator - core algorithm
+- JAH-ALLTYPES-2599-PUB-04 Wi Fi Queue Credit Based Shaper Send Slope Simulator - data structures
+- JAH-ALLTYPES-2599-PUB-05 Wi Fi Queue Credit Based Shaper Send Slope Simulator - interfaces and protocols
+- JAH-ALLTYPES-2599-PUB-06 Wi Fi Queue Credit Based Shaper Send Slope Simulator - deterministic test
+- JAH-ALLTYPES-2599-PUB-07 Wi Fi Queue Credit Based Shaper Send Slope Simulator - works-or-not criterion
+- JAH-ALLTYPES-2599-PUB-08 Wi Fi Queue Credit Based Shaper Send Slope Simulator - substitute simulator
+- JAH-ALLTYPES-2599-PUB-09 Wi Fi Queue Credit Based Shaper Send Slope Simulator - benchmark against plain baseline
+- JAH-ALLTYPES-2599-PUB-10 Wi Fi Queue Credit Based Shaper Send Slope Simulator - failure modes
+- JAH-ALLTYPES-2599-PUB-11 Wi Fi Queue Credit Based Shaper Send Slope Simulator - safety and boundaries
+- JAH-ALLTYPES-2599-PUB-12 Wi Fi Queue Credit Based Shaper Send Slope Simulator - accessibility plain version
+- JAH-ALLTYPES-2599-PUB-13 Wi Fi Queue Credit Based Shaper Send Slope Simulator - privacy design
+- JAH-ALLTYPES-2599-PUB-14 Wi Fi Queue Credit Based Shaper Send Slope Simulator - provenance and Signature ID
+- JAH-ALLTYPES-2599-PUB-15 Wi Fi Queue Credit Based Shaper Send Slope Simulator - generator option space
+- JAH-ALLTYPES-2599-PUB-16 Wi Fi Queue Credit Based Shaper Send Slope Simulator - website and AI behavior
+- JAH-ALLTYPES-2599-PUB-17 Wi Fi Queue Credit Based Shaper Send Slope Simulator - calculator design
+- JAH-ALLTYPES-2599-PUB-18 Wi Fi Queue Credit Based Shaper Send Slope Simulator - patent/spec draft points
+- JAH-ALLTYPES-2599-PUB-19 Wi Fi Queue Credit Based Shaper Send Slope Simulator - gap evidence in manifest
+- JAH-ALLTYPES-2599-PUB-20 Wi Fi Queue Credit Based Shaper Send Slope Simulator - hourly expansion next step
